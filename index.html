@@ -1,74 +1,61 @@
 <!DOCTYPE html>
-   <html lang="en">
-   <head>
-      <meta charset="UTF-8">
-      <meta name="description" content="Sushi restaurant with fresh ingredients and artisanal preparation. Authentic flavors, quality service, and a unique Japanese dining experience.">
-      <meta name="robots" content="index, follow">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sushi House | Slurp loudly</title>
+<meta name="description" content="A sushi and ramen restaurant page where a bowl of ramen is filled as you scroll, with a menu and a basket.">
+<link rel="icon" href="img/roe.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main"><img src="img/roe.webp" alt="" width="400" height="383">Sushi House</a>
+  <nav aria-label="Main"><a href="#make">One bowl</a><a href="#menu">Menu</a><a href="#about">Kitchen</a><a href="#find">Find us</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<div class="sun" aria-hidden="true"></div>
+  <h1><span><i>Slurp it</i></span> <span><i>loudly</i></span></h1>
+  <div class="prod"><img src="img/tray.webp" alt="A black tray full of sushi rolls and nigiri" width="800" height="501"></div>
+  <img class="bit k1" src="img/miso.webp" alt="" width="600" height="408"><img class="bit k2" src="img/soy.webp" alt="" width="400" height="272"><img class="bit k3" src="img/wasabi.webp" alt="" width="400" height="272"><img class="bit k4" src="img/bamboo.webp" alt="" width="600" height="338">
+  <div class="say"><p>Ramen, sushi and small things in baskets. The kitchen likes noise.</p><a class="btn" href="#menu">See the menu</a></div>
+</div></section>
 
-      <!--=============== FAVICON ===============-->
-      <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><svg viewBox="0 0 600 600"><circle cx="300" cy="300" r="280" fill="#fff"/><circle cx="300" cy="300" r="262" fill="#f1ddc4"/><circle id="broth" cx="300" cy="300" r="240" fill="#c9772f"/><g id="fat" fill="#e79a48"><circle cx="360" cy="300" r="8"/><circle cx="246" cy="349" r="12"/><circle cx="308" cy="214" r="16"/><circle cx="360" cy="379" r="20"/><circle cx="190" cy="280" r="8"/><circle cx="405" cy="233" r="12"/><circle cx="264" cy="433" r="16"/><circle cx="230" cy="166" r="20"/><circle cx="454" cy="356" r="8"/><circle cx="136" cy="367" r="12"/><circle cx="381" cy="128" r="16"/><circle cx="361" cy="494" r="20"/><circle cx="113" cy="192" r="8"/></g><g fill="none" stroke="#ffe39a" stroke-width="15" stroke-linecap="round"><path pathLength="1" class="nd" transform="rotate(-20 300 300)" d="M150 180q50 34 100 0t100 0 100 0"/><path pathLength="1" class="nd" transform="rotate(-20 300 300)" d="M120 210q60 34 120 0t120 0 120 0"/><path pathLength="1" class="nd" transform="rotate(-20 300 300)" d="M100 240q67 34 133 0t133 0 133 0"/><path pathLength="1" class="nd" transform="rotate(-20 300 300)" d="M90 270q70 34 140 0t140 0 140 0"/><path pathLength="1" class="nd" transform="rotate(70 300 300)" d="M110 230q63 40 127 0t127 0 127 0"/><path pathLength="1" class="nd" transform="rotate(70 300 300)" d="M95 260q68 40 137 0t137 0 137 0"/><path pathLength="1" class="nd" transform="rotate(-20 300 300)" d="M95 330q68 34 137 0t137 0 137 0"/><path pathLength="1" class="nd" transform="rotate(-20 300 300)" d="M105 360q65 34 130 0t130 0 130 0"/><path pathLength="1" class="nd" transform="rotate(-20 300 300)" d="M122 390q59 34 119 0t119 0 119 0"/><path pathLength="1" class="nd" transform="rotate(-20 300 300)" d="M150 420q50 34 100 0t100 0 100 0"/><path pathLength="1" class="nd" transform="rotate(70 300 300)" d="M95 340q68 40 137 0t137 0 137 0"/><path pathLength="1" class="nd" transform="rotate(70 300 300)" d="M110 370q63 40 127 0t127 0 127 0"/></g></svg><img class="full" src="img/top.webp" alt="" width="776" height="795"><img class="sticks" src="img/sticks.webp" alt="" width="600" height="395"></div>
+  <div><h2>One bowl</h2><ol id="steps">
+    <li><h3>Broth first</h3><p>It has been on the stove since yesterday. We only turned it down once.</p></li>
+    <li><h3>Then the noodles</h3><p>One minute and forty seconds. There is a small bell for it.</p></li>
+    <li><h3>Everything on top</h3><p>Pork, egg, mushrooms and seaweed, each in its own corner.</p></li>
+    <li><h3>Now be quick</h3><p>Noodles wait for nobody. Talk after.</p></li>
+  </ol></div>
+</div></div></section>
 
-      <!--=============== REMIXICONS ===============-->
-      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css">
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">Menu</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
 
-      <!--=============== SWIPER CSS ===============-->
-      <link rel="stylesheet" href="">
-
-      <!--=============== CSS ===============-->
-      <link rel="stylesheet" href="assets/css/styles.css">
-
-      <title>Sushi Restaurant | Authentic Japanese Flavors | Bedimcode</title>
-   </head>
-   <body>
-      <!--==================== HEADER & NAV ====================-->
-      <header class="header" id="header">
-         
-      </header>
-
-      <!--==================== MAIN ====================-->
-      <main class="main">
-         <!--==================== HOME SECTION ====================-->
-         <section class="home section" id="home">
-            
-         </section>
-
-         <!--==================== ABOUT SECTION ====================-->
-         <section class="about section" id="about">
-            
-         </section>
-
-         <!--==================== MENU SECTION ====================-->
-         <section class="menu section" id="menu">
-            
-         </section>
-
-         <!--==================== NEW SECTION ====================-->
-         <section class="new section" id="new">
-            
-         </section>
-
-         <!--==================== CONTACT SECTION ====================-->
-         <section class="contact section" id="contact">
-            
-         </section>
-      </main>
-
-      <!--==================== FOOTER ====================-->
-      <footer class="footer">
-         
-      </footer>
-
-      <!--========== SCROLL UP ==========-->
-      
-
-      <!--=============== SCROLLREVEAL ===============-->
-      <script src=""></script>
-
-      <!--=============== SWIPER JS ===============-->
-      <script src=""></script>
-
-      <!--=============== MAIN JS ===============-->
-      <script src="assets/js/main.js"></script>
-   </body>
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">The kitchen is open</h2><p class="rise">You can see every pot from every seat. If the cook drops something, you will know.</p><p class="rise">Broth is made once a day. When it is gone, we wash up.</p></div>
+  <div class="pic2 rise"><img src="img/plate.webp" alt="A slate board with four pieces of nigiri" width="800" height="450" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/sashimi.webp" alt="A plate of salmon sashimi with lemon" width="600" height="433" loading="lazy"></div>
+  <div><h2 class="rise">Down the red stairs</h2><p class="rise">Lunch from twelve, dinner from six, closed on Mondays because the broth needs a day too.</p><p class="rise"><a class="btn" href="#menu">Order to take away</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(32vw,520px)"><span style="--i:0">S</span><span style="--i:1">l</span><span style="--i:2">u</span><span style="--i:3">r</span><span style="--i:4">p</span></p><div class="wrap foot"><p>Elbows on the counter is fine.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
 </html>
